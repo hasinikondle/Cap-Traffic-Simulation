@@ -1,0 +1,28 @@
+2026-02-14 14:57:23,963 | INFO | Line:6 | Traffic Simulation Started
+2026-02-14 14:58:30,083 | INFO | Line:6 | Traffic Simulation Started
+2026-02-14 14:59:35,494 | INFO | Line:6 | Traffic Simulation Started
+2026-02-14 14:59:40,575 | INFO | Line:7 | Traffic signal created with vehicle count = 40
+2026-02-14 14:59:40,575 | INFO | Line:7 | Traffic signal created with vehicle count = 20
+2026-02-14 14:59:40,576 | INFO | Line:5 | SignalController started for City Signal
+2026-02-14 15:00:11,196 | INFO | Line:6 | Traffic Simulation Started
+2026-02-14 15:00:14,725 | INFO | Line:7 | Traffic signal created with vehicle count = 50
+2026-02-14 15:00:14,726 | INFO | Line:7 | Traffic signal created with vehicle count = 35
+2026-02-14 15:00:14,726 | INFO | Line:5 | SignalController started for City Signal
+2026-02-14 15:00:14,726 | INFO | Line:11 | Calulating green time for city signal
+2026-02-14 15:00:14,726 | INFO | Line:7 | City Signal ---> Green for 60 seconds
+2026-02-14 15:00:14,726 | INFO | Line:8 | SignalController operation completed
+2026-02-14 15:00:14,726 | INFO | Line:5 | SignalController started for Highway Signal
+2026-02-14 15:00:27,384 | INFO | Line:6 | Traffic Simulation Started
+2026-02-14 15:00:30,430 | INFO | Line:7 | Traffic signal created with vehicle count = 40
+2026-02-14 15:00:30,430 | INFO | Line:7 | Traffic signal created with vehicle count = 30
+2026-02-14 15:00:30,430 | INFO | Line:5 | SignalController started for City Signal
+2026-02-14 15:00:30,431 | INFO | Line:11 | Calulating green time for city signal
+2026-02-14 15:00:30,431 | INFO | Line:7 | City Signal ---> Green for 60 seconds
+2026-02-14 15:00:30,431 | INFO | Line:8 | SignalController operation completed
+2026-02-14 15:00:30,431 | INFO | Line:5 | SignalController started for Highway Signal
+2026-02-14 15:00:30,432 | INFO | Line:11 | Calulating green time for highway signal
+2026-02-14 15:00:30,432 | INFO | Line:7 | Highway Signal ---> Green for 90 seconds
+2026-02-14 15:00:30,432 | INFO | Line:8 | SignalController operation completed
+2026-02-14 15:00:30,432 | INFO | Line:19 | Simulation Completed
+2026-02-14 15:00:30,432 | INFO | Line:7 | Traffic signal created with vehicle count = 30
+2026-02-14 15:00:30,432 | INFO | Line:7 | Traffic signal created with vehicle count = 40
